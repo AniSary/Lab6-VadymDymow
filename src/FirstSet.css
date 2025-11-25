@@ -1,0 +1,27 @@
+.first-set-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.first-set-container input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.first-set-container button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  font-size: 14px;
+}
+
+.fantasy-result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 4px;
+}

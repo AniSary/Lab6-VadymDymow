@@ -1,24 +1,26 @@
-import logo from './logo.svg';
+import React, { useState } from 'react';
+import { FantasyProvider } from './FantasyContext';
+import FirstSet from './FirstSet';
+import SecondSet from './SecondSet';
 import './App.css';
 
 function App() {
+  const [currentSet, setCurrentSet] = useState(1);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <FantasyProvider>
+      <div className="App">
+        <nav style={{ padding: '10px', backgroundColor: '#f0f0f0' }}>
+          <button onClick={() => setCurrentSet(1)} style={{ marginRight: '10px' }}>
+            First Set
+          </button>
+          <button onClick={() => setCurrentSet(2)}>
+            Second Set
+          </button>
+        </nav>
+        {currentSet === 1 ? <FirstSet /> : <SecondSet />}
+      </div>
+    </FantasyProvider>
   );
 }
 

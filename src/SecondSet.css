@@ -1,0 +1,33 @@
+.second-set-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.second-set-container input,
+.second-set-container textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+}
+
+.second-set-container button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  font-size: 14px;
+}
+
+.screen-item {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.screen-item h3 {
+  margin-top: 0;
+}
